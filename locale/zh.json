@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "HTML 转图片",
+    "description": "用 Takumi 在进程内把 HTML/CSS 字符串渲染成 PNG、JPEG 或 WebP 文件，不启动浏览器。支持 flexbox、grid、table 布局、<style> 样式块、媒体查询、渐变和圆角；不执行脚本、不加载远程样式表。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: html-to-image
+      name: dsh-html-to-image
+      config: {}

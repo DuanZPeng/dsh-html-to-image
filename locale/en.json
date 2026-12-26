@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "HTML to image",
+    "description": "Render HTML and CSS strings into PNG, JPEG or WebP files with Takumi, in-process and without a browser. Supports flexbox, grid, table layout, <style> blocks, media queries, gradients and border-radius; scripts and remote stylesheets are ignored.",
+    "detail": "docs/DETAIL.md"
+  }
+}
